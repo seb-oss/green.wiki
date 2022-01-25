@@ -65,6 +65,6 @@ Run the following command from the lib folder of each project in our dist folder
 npm publish
 ``` 
 
-### 4. Add release to Github (optional)
+### 4. Add release to Github
 
-Step 1-3 will only publish the libs to npm but ideally we'd like to publish them to Github too and add release notes as well. This is also a manual process right now which can be done [here](https://github.com/sebgroup/green/releases/new).
+Step 1-3 will only publish the libs to npm but ideally we'd like to publish them to Github too and add release notes as well. This is also a manual process right now which can be done [here](https://github.com/sebgroup/green/releases/new). Create a tag and a release on the main branch (this allows us to check out a certain release and make hot fixes etc.).
