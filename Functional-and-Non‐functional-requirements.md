@@ -59,4 +59,4 @@
 - Component should be resizable in an intuitive way for the component usecase
 - Write a component description ("How to use this component") and add a link to Design Library
 - Merged to main file and write merge message
--[] Published in version and write feature/fix message
+- [ ] Published in version and write feature/fix message
