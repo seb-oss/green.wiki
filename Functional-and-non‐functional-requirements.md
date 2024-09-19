@@ -1,3 +1,7 @@
+## Functional requirements
+
+Todo....
+
 ## Non-functional requirements
 
 ### Accessibility
