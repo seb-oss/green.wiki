@@ -27,8 +27,8 @@ Todo....
 - Test component in User Test of Flow
 
 ### Visual design
-- Have 2023 design
-- Have 2016 design
+- 2023 design
+- Transitional styles - have 2016 design or design that match with 2016
 - Get reviewed visual design manager/team
 
 ### Mobile
@@ -39,28 +39,28 @@ Todo....
 - Check with mobile manager/team (Green Coaching or seperate meeting)
 	
 ### Code
-- API
-- Styling 2023
-- Styling 2016
-- Accessibility (test in screen reader, keyboard navigation)
-- Tests
-- Stories in storybook
-- Documentation
 - Read the README in github: https://github.com/sebgroup/green
+- Styling 2023
+- Transitional styles - implement 2016 design or design that match with 2016
+- Accessibility (test in screen reader, keyboard navigation) follow WCAG 2.1
+- Unit/Component tests
+- Stories in storybook
+- Documentation in storybook
 	
 ### Documentation
-- Have you researched similar components/features? What should it be called?
+- Research similar component and make a name for it that aligns with SEB and similar components/patterns.
 - Is component applicable in more than one use case?
 - When contributing to seb.io - start with the default headers.
-- Check with documentation manager/team (in Green Coaching or separate meeting)
+- Review documentation with Green team (in Green Coaching or separate meeting)
 	
 ### Figma
-- Component in branch in Figma
+- Component created in branch in Figma, merged when done
 - Have a mobile first approach
 - There should be placeholder text that is very general, don’t write suggested examples.
 - Create components variants if needed
 - Component properties for text layers to component can toggle visibility of text that is needed/not needed
 - Component should be resizable in an intuitive way for the component usecase
-- Write a component description ("How to use this component") and add a link to Design Library
-- Merged to main file and write merge message
+- Write a component description ("How to use this component") and add a link to Design Library 
+- Add link to component in storybook as a developer resource
+- Merged to main file and write merge message stating what has been added
 - Published in version and write feature/fix message
