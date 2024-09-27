@@ -18,7 +18,7 @@ Todo....
 - **Code Readability:** The component should be written in a clear, well-documented, and easily understandable manner to ensure long-term maintainability by various developers. Use the Prettier config from the Green repository.
 - Version Control: Maintain version control to track changes, allowing for updates and rollbacks without breaking functionality.
 - Testability: The component should be structured to support easy unit testing, ensuring that modifications can be tested without affecting the rest of the system.
-- Code Reviews: Follow best practices by reading the README in the relevant GitHub repository (e.g., https://github.com/sebgroup/green). Get the component reviewed by the appropriate team.
+- Code Reviews: Follow best practices by reading the README in the relevant GitHub repository (e.g., https://github.com/sebgroup/green). Get the component reviewed by the Green team.
 
 ### 4. Compatibility
 - **Cross-browser Compatibility:** The component must be compatible with all modern web browsers and degrade gracefully for older or unsupported browsers.
