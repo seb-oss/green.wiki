@@ -1,3 +1,5 @@
+## THIS COMPONENT CHECKLIST IS DEPRECATED IN FAVOR OF [FUNCTIONAL AND NON-FUNCTIONAL REQUIREMENTS](https://github.com/seb-oss/green/wiki/Functional-and-non%E2%80%90functional-requirements)
+
 ### Accessibility
 - Make sure tab order is correct for keyboard use
 - Verify correct headings order
